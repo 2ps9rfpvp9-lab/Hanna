@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>happy eid ya hanona🌙🍬</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: #fffdf9;
+            color: #333;
+            overflow-x: hidden;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #particles-js {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        section {
+            min-height: 80vh;
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 30px;
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            max-width: 500px;
+        }
+
+        section.active { display: flex; }
+
+        .eid-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 30px;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.08);
+            border: 2px solid rgba(0, 128, 128, 0.05);
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+        }
+
+        .main-title {
+            color: #008080;
+            font-size: 36px;
+            margin: 0 0 10px 0;
+            font-weight: 900;
+        }
+
+        .sub-title {
+            color: #ffafbd;
+            font-size: 28px;
+            margin: 0 0 25px 0;
+            direction: ltr; 
+        }
+
+        .eid-msg {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .festive-list {
+            text-align: right;
+            margin: 25px 0;
+            list-style: none;
+            padding: 0;
+            width: 100%;
+        }
+
+        .festive-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 15px;
+        }
+        
+        .festive-item:hover { background: #f0f8f8; }
+
+        .icon-box {
+            font-size: 25px;
+            margin-left: 15px;
+            width: 40px;
+            text-align: center;
+        }
+
+        .item-text { font-size: 17px; color: #333; font-weight: 700; }
+
+        .btn-eid {
+            background: #008080;
+            color: white;
+            border: none;
+            padding: 18px 40px;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+            width: 90%;
+            box-shadow: 0 5px 15px rgba(0, 128, 128, 0.2);
+            font-family: system-ui, sans-serif;
+        }
+
+        .btn-eid:hover { background: #006666; }
+
+        .hero-icon { font-size: 100px; margin-bottom: 20px; display: block; }
+        .starting-text { font-size: 18px; color: #777; letter-spacing: 1px; margin-bottom: 30px;}
+
+        /* تنسيق خاص لزر الفيديو */
+        .video-box {
+            cursor: pointer; 
+            background: #000; 
+            border-radius: 25px; 
+            padding: 30px 15px; 
+            color: white; 
+            margin: 20px 0; 
+            border: 3px solid #fe2c55; 
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .video-box:active { background: #222; }
+    </style>
+</head>
+<body>
+
+<div id="particles-js"></div>
+
+<section class="active" id="s1">
+  <div class="eid-card">
+    <span class="hero-icon">🎁</span>
+    <h1 class="main-title">to hanona ..</h1>
+    <p class="starting-text">فيه مفاجأة مخصوصة لاجمل حنونة</p>
+    <button class="btn-eid" onclick="next()">open it ya hanona ✨</button>
+  </div>
+</section>
+
+<section id="s2">
+  <div class="eid-card">
+    <div style="font-size: 50px; margin-bottom: 10px;">🌸</div>
+    <h1 class="main-title">عيد فطر مبارك</h1>
+    <h2 class="sub-title">Hanoona</h2>
+    <div style="margin: 20px 0;">
+        <span style="font-size: 70px;">🍭</span>
+    </div>
+    <p class="eid-msg">كل سنة وانتي طيبة يا اجمل حد عرفته الفتره دي ، يا رب العيد ده يكون وش الخير عليكي وتفضلي منورة حياتنا بضحكتك.</p>
+    <button class="btn-eid" onclick="next()">شوفي العيدية →</button>
+  </div>
+</section>
+
+<section id="s3">
+  <div class="eid-card">
+    <h1 class="main-title">enjoy ur Eid 💅</h1>
+    <div class="festive-list">
+      <div class="festive-item">
+        <div class="icon-box">🍫</div>
+        <div class="item-text">كلي شوكولاتة كتير النهاردة مسموحلك</div>
+      </div>
+      <div class="festive-item">
+        <div class="icon-box">🤳</div>
+        <div class="item-text">take some cool photos</div>
+      </div>
+      <div class="festive-item">
+        <div class="icon-box">🎈</div>
+        <div class="item-text">have fun day ya ro7iiiii</div>
+      </div>
+    </div>
+    <button class="btn-eid" onclick="next()">قربنا نخلص.. →</button>
+  </div>
+</section>
+
+<section id="s4">
+  <div class="eid-card">
+    <h1 class="main-title">بهجة العيد 🎬</h1>
+    <p class="eid-msg">إهداء بسيط ليكي يا حنونة</p>
+    
+    <div class="video-box" onclick="openTikTok()">
+        <span style="font-size: 50px; display: block; margin-bottom: 10px;">▶️</span>
+        <h3 style="margin: 0; font-size: 20px; color: #25f4ee;">اضغطي هنا لفتح الفيديو</h3>
+        <p style="margin: 5px 0 0 0; opacity: 0.7; font-size: 12px;">(هيفتح في تيك توك فوراً)</p>
+    </div>
+
+    <button class="btn-eid" onclick="next()">آخر كلمة ليكي ❤️</button>
+  </div>
+</section>
+
+<section id="s5">
+    <div class="eid-card">
+      <h1 class="main-title">إلى حنونة ✨</h1>
+      <div class="eid-msg" style="text-align: right; font-weight: 700;">
+        عالعيد ده اكتشفت ان وجودك بقا ليه طعم ف حياتي و وجودك هو احلي عيديه السنادي  <br><br>
+        يا رب دايماً اشوفك بخير  وسعيدة، وكل عيد وإحنا سوا. <br><br>
+        <span style="color: var(--soft-pink); font-family: 'Pacifico', cursive; font-size: 22px; display: block; text-align: center; margin-top: 20px; direction: ltr;">Eid Mubarak, Hanoona 🫶🏻</span>
+      </div>
+      <button class="btn-eid" onclick="restart()">شوفتيها تاني؟ 🔄</button>
+    </div>
+</section>
+
+<script>
+  let current = 1;
+
+  function next() {
+    document.getElementById("s" + current).classList.remove("active");
+    current++;
+    const nextSec = document.getElementById("s" + current);
+    if(nextSec) nextSec.classList.add("active");
+  }
+
+  function openTikTok() {
+    const videoUrl = "https://vt.tiktok.com/ZSuCTEKH9/";
+    const win = window.open(videoUrl, '_blank');
+    if (!win) {
+        window.location.href = videoUrl;
+    }
+  }
+
+  function restart() {
+    document.getElementById("s" + current).classList.remove("active");
+    current = 1;
+    document.getElementById("s1").classList.add("active");
+  }
+</script>
+
+</body>
+</html>
